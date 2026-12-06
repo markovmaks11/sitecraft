@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#292018">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="description" content="CITESCRAFT is a website design portfolio featuring Relic Ink, Voskresenskii, PROCOFFEE and Loudmeter.">
+  <meta property="og:title" content="CITESCRAFT — website portfolio">
+  <meta property="og:description" content="Four website projects by CITESCRAFT.">
+  <meta property="og:image" content="assets/laptop.webp">
+  <title>CITESCRAFT — website portfolio</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="contacts.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to work</a>
+  <main>
+    <section class="hero" aria-labelledby="name" data-enter>
+      <picture class="hero-art">
+        <source media="(max-width: 640px)" srcset="assets/laptop-mobile.webp">
+        <img src="assets/laptop.webp" width="1600" height="900" alt="" fetchpriority="high">
+      </picture>
+      <div class="hero-content wrap">
+        <h1 id="name">CITESCRAFT</h1>
+        <div class="hero-bottom">
+          <div class="intro">
+            <p>my portfolio page with websites</p>
+            <nav class="socials" aria-label="Social profiles">
+              <a class="social" data-contact="instagram" aria-disabled="true">My IG</a>
+              <a class="social" data-contact="telegram" aria-disabled="true">My TG</a>
+              <a class="social" data-contact="x" aria-disabled="true">My X</a>
+              <a class="social" data-contact="channel" aria-disabled="true">My TG channel</a>
+            </nav>
+          </div>
+          <a class="work-link" href="#work"><span>Selected work</span><i class="down" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="ticker" data-ticker>
+        <div class="ticker-window">
+          <div class="ticker-track">
+            <ul class="ticker-list">
+              <li>Websites</li><li>Design</li><li>Finalization of the site</li><li>Landing page</li><li>Redesign</li>
+            </ul>
+            <ul class="ticker-list" aria-hidden="true">
+              <li>Websites</li><li>Design</li><li>Finalization of the site</li><li>Landing page</li><li>Redesign</li>
+            </ul>
+          </div>
+        </div>
+        <button type="button" class="ticker-toggle" aria-label="Pause scrolling text" hidden></button>
+      </div>
+    </section>
+
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <div class="work-heading"><h2 id="work-title">Selected work</h2></div>
+      <div class="gallery">
+        <button type="button" class="project" aria-haspopup="dialog">
+          <img src="assets/relic-ink.webp" width="1440" height="900" alt="Relic Ink tattoo studio homepage with a black-ink angel illustration" loading="lazy">
+          <span class="project-title">Relic Ink</span>
+        </button>
+        <button type="button" class="project" aria-haspopup="dialog">
+          <img src="assets/voskresenskii.webp" width="1440" height="900" alt="Voskresenskii tour homepage showing a glass figure above a night city" loading="lazy">
+          <span class="project-title">Voskresenskii V-Tour</span>
+        </button>
+        <button type="button" class="project" aria-haspopup="dialog">
+          <img src="assets/procoffee.webp" width="1440" height="900" alt="PROCOFFEE café homepage with a cup of coffee and latte art" loading="lazy">
+          <span class="project-title">PROCOFFEE</span>
+        </button>
+        <button type="button" class="project" aria-haspopup="dialog">
+          <img src="assets/loudmeter.webp" width="1440" height="900" alt="Loudmeter influencer agency homepage with neon type and colorful tags" loading="lazy">
+          <span class="project-title">Loudmeter</span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="brand-small" href="#top" aria-label="CITESCRAFT, back to top">CITESCRAFT</a>
+    <a href="#top">Back to top</a>
+  </footer>
+  <dialog id="project-preview" aria-labelledby="preview-title">
+    <div class="preview-content">
+      <div class="preview-header"><h2 id="preview-title"></h2><button class="close" type="button" aria-label="Close preview" autofocus></button></div>
+      <img class="preview-image" alt="" width="1440" height="900" hidden>
+    </div>
+  </dialog>
+</body>
+</html>
